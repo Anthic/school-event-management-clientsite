@@ -1,0 +1,8 @@
+@import url("https://fonts.googleapis.com/css2?family=Libertinus+Math&display=swap");
+@import "tailwindcss";
+@plugin "daisyui";
+body {
+  font-family: "Libertinus Math", system-ui;
+  background: linear-gradient(135deg, #d788eb, #6866e5, #80ddf1);
+  
+}

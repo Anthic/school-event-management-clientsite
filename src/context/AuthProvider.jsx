@@ -23,7 +23,7 @@ export const AuthProvider = ({ children }) => {
     const fetchData = async () => {
       if (token) {
         try {
-          const resp = await fetch("http://localhost:3000/api/auth/me", {
+          const resp = await fetch(`${import.meta.env.VITE_API_URL}/api/auth/me`, {
             headers: { Authorization: `Bearer ${token}` },
           });
           if (resp.ok) {
